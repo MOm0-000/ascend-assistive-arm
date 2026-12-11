@@ -1,0 +1,4 @@
+# Vision and offline regression tests. ROS and Ascend components are installed separately.
+numpy>=1.23.5,<2
+opencv-python>=4.6,<4.12
+ultralytics>=8.0,<9

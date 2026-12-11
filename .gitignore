@@ -1,0 +1,28 @@
+# Local secrets and device-specific assets
+.env
+.env.*
+!.env.example
+/TRASH/
+/local/
+/models/*
+!/models/README.md
+/config/offset.txt
+/ros2_ws/src/dofbot_moveit/lib/*.so
+
+# Build products and local tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+install/
+log/
+logs/
+/runs/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.swp
+*.tmp
+~$*
